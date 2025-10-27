@@ -87,7 +87,8 @@ in the accompanying report.
 ---
 
 ## 📄 Report
-📄 [View Full Final Year Project Report (PDF)](Statistical_Modeling_of_Socio_Demographic_and_Lifestyle_Factors_Associated_with_Asthma.pdf)
+📄 [View Full Final Year Project Report (PDF)](NYC_CHS_Asthma_Analysis.pdf)
+
 
 ---
 
